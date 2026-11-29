@@ -8,6 +8,7 @@ If you want your AI projects to perform, you need memory. No memory, no momentum
 
 [![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-com.nestdaddy%2Fmemory-0a7c4e)](https://registry.modelcontextprotocol.io/v0/servers?search=com.nestdaddy/memory)
 [![7 days free](https://img.shields.io/badge/7%20days-free-15181e)](https://nestdaddy.com/memory)
+[![NestDaddy Memory MCP connector](https://glama.ai/mcp/connectors/com.nestdaddy/memory/badges/score.svg)](https://glama.ai/mcp/connectors/com.nestdaddy/memory)
 
 ```
 https://nestdaddy.com/memory/mcp
